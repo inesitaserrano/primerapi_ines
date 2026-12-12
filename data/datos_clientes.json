@@ -1,0 +1,262 @@
+[
+  {
+    "id_cliente": "CLI-2026-894021",
+    "informacion_personal": {
+      "nombre": "Ana",
+      "apellido": "Gómez",
+      "fecha_nacimiento": "1992-04-12",
+      "pais_residencia": "ES"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 45000.0,
+      "score_crediticio_interno": 740,
+      "puntuacion_riesgo_pld": 0.18
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2021-10-15T08:30:00Z",
+      "ultima_actividad": "2026-06-15T10:15:24Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 1,
+      "tarjetas_credito": 2,
+      "prestamos_vigentes": 0,
+      "inversiones": true
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-123456",
+    "informacion_personal": {
+      "nombre": "Carlos",
+      "apellido": "Ruiz",
+      "fecha_nacimiento": "1985-07-22",
+      "pais_residencia": "MX"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Empresa",
+      "nivel_ingresos_anual": 120000.0,
+      "score_crediticio_interno": 810,
+      "puntuacion_riesgo_pld": 0.05
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2019-03-10T11:00:00Z",
+      "ultima_actividad": "2026-05-20T15:45:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 2,
+      "tarjetas_credito": 1,
+      "prestamos_vigentes": 1,
+      "inversiones": false
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300001",
+    "informacion_personal": {
+      "nombre": "Lucia",
+      "apellido": "Martin",
+      "fecha_nacimiento": "1978-11-03",
+      "pais_residencia": "ES"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 68000.0,
+      "score_crediticio_interno": 785,
+      "puntuacion_riesgo_pld": 0.09
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2017-06-21T09:15:00Z",
+      "ultima_actividad": "2026-10-02T13:20:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 2,
+      "tarjetas_credito": 2,
+      "prestamos_vigentes": 1,
+      "inversiones": true
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300002",
+    "informacion_personal": {
+      "nombre": "Mateo",
+      "apellido": "Sanchez",
+      "fecha_nacimiento": "1990-02-17",
+      "pais_residencia": "AR"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 39000.0,
+      "score_crediticio_interno": 690,
+      "puntuacion_riesgo_pld": 0.24
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2022-01-08T12:00:00Z",
+      "ultima_actividad": "2026-09-18T08:42:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 1,
+      "tarjetas_credito": 1,
+      "prestamos_vigentes": 1,
+      "inversiones": false
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300003",
+    "informacion_personal": {
+      "nombre": "Sofia",
+      "apellido": "Lopez",
+      "fecha_nacimiento": "1988-08-29",
+      "pais_residencia": "CO"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 52000.0,
+      "score_crediticio_interno": 755,
+      "puntuacion_riesgo_pld": 0.12
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2020-04-13T10:30:00Z",
+      "ultima_actividad": "2026-11-01T16:05:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 1,
+      "tarjetas_credito": 3,
+      "prestamos_vigentes": 0,
+      "inversiones": true
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300004",
+    "informacion_personal": {
+      "nombre": "Diego",
+      "apellido": "Fernandez",
+      "fecha_nacimiento": "1975-05-14",
+      "pais_residencia": "CL"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Empresa",
+      "nivel_ingresos_anual": 210000.0,
+      "score_crediticio_interno": 825,
+      "puntuacion_riesgo_pld": 0.04
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2016-09-02T14:00:00Z",
+      "ultima_actividad": "2026-08-26T11:11:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 3,
+      "tarjetas_credito": 4,
+      "prestamos_vigentes": 2,
+      "inversiones": true
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300005",
+    "informacion_personal": {
+      "nombre": "Valentina",
+      "apellido": "Torres",
+      "fecha_nacimiento": "1995-12-06",
+      "pais_residencia": "PE"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 31000.0,
+      "score_crediticio_interno": 710,
+      "puntuacion_riesgo_pld": 0.2
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2023-02-19T07:45:00Z",
+      "ultima_actividad": "2026-07-30T09:25:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 1,
+      "tarjetas_credito": 1,
+      "prestamos_vigentes": 0,
+      "inversiones": false
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300006",
+    "informacion_personal": {
+      "nombre": "Javier",
+      "apellido": "Moreno",
+      "fecha_nacimiento": "1982-03-25",
+      "pais_residencia": "ES"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 74000.0,
+      "score_crediticio_interno": 800,
+      "puntuacion_riesgo_pld": 0.07
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2018-12-11T16:20:00Z",
+      "ultima_actividad": "2026-10-14T12:50:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 2,
+      "tarjetas_credito": 2,
+      "prestamos_vigentes": 1,
+      "inversiones": true
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300007",
+    "informacion_personal": {
+      "nombre": "Camila",
+      "apellido": "Herrera",
+      "fecha_nacimiento": "1991-06-09",
+      "pais_residencia": "UY"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Particular",
+      "nivel_ingresos_anual": 47000.0,
+      "score_crediticio_interno": 735,
+      "puntuacion_riesgo_pld": 0.15
+    },
+    "estado_cuenta": {
+      "activo": false,
+      "fecha_alta": "2020-08-05T13:10:00Z",
+      "ultima_actividad": "2025-12-19T17:35:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 0,
+      "tarjetas_credito": 0,
+      "prestamos_vigentes": 0,
+      "inversiones": false
+    }
+  },
+  {
+    "id_cliente": "CLI-2026-300008",
+    "informacion_personal": {
+      "nombre": "Andres",
+      "apellido": "Navarro",
+      "fecha_nacimiento": "1969-09-30",
+      "pais_residencia": "MX"
+    },
+    "segmentacion": {
+      "tipo_cliente": "Empresa",
+      "nivel_ingresos_anual": 185000.0,
+      "score_crediticio_interno": 790,
+      "puntuacion_riesgo_pld": 0.08
+    },
+    "estado_cuenta": {
+      "activo": true,
+      "fecha_alta": "2015-05-27T10:00:00Z",
+      "ultima_actividad": "2026-11-06T14:30:00Z"
+    },
+    "productos_activos": {
+      "cuentas_corrientes": 2,
+      "tarjetas_credito": 3,
+      "prestamos_vigentes": 1,
+      "inversiones": true
+    }
+  }
+]
